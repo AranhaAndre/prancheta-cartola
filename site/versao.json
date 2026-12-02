@@ -1,10 +1,10 @@
 {
- "impressao": "b8054c015fc2f9341d8194ffcbf060e82dec4f9224e16cb6aa82e0e03c14c3af",
+ "impressao": "d89d3cad0e1ecf80f2b4233ce4caa34960133466e0fa8fb1f36300f651a28869",
  "ate_rodada": 37,
  "jogadores": 780,
  "mercado": true,
- "mercado_capturado": "2026-12-01 19:52",
- "publicado_ts": 1796165559,
- "publicado": "2026-12-01 19:52 -03",
- "motivo": "rodada nova de scouts (36 -> 37)"
+ "mercado_capturado": "2026-12-02 18:44",
+ "publicado_ts": 1796247875,
+ "publicado": "2026-12-02 18:44 -03",
+ "motivo": "dados ou painel mudaram"
 }
