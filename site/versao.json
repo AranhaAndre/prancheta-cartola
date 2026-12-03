@@ -1,10 +1,10 @@
 {
- "impressao": "d89d3cad0e1ecf80f2b4233ce4caa34960133466e0fa8fb1f36300f651a28869",
+ "impressao": "e3426ae2b02f054ed72b46e4cc65fe049e00ec110da6c7c5b0f21e79aa51b64c",
  "ate_rodada": 37,
- "jogadores": 780,
+ "jogadores": 783,
  "mercado": true,
- "mercado_capturado": "2026-12-02 18:44",
- "publicado_ts": 1796247875,
- "publicado": "2026-12-02 18:44 -03",
+ "mercado_capturado": "2026-12-03 18:37",
+ "publicado_ts": 1796333847,
+ "publicado": "2026-12-03 18:37 -03",
  "motivo": "dados ou painel mudaram"
 }
