@@ -1,10 +1,10 @@
 {
- "impressao": "e3426ae2b02f054ed72b46e4cc65fe049e00ec110da6c7c5b0f21e79aa51b64c",
- "ate_rodada": 37,
+ "impressao": "9ee2761957430948aef39647bc9872491ce918cfec819769883fad987ff04f31",
+ "ate_rodada": 38,
  "jogadores": 783,
  "mercado": true,
- "mercado_capturado": "2026-12-04 08:06",
- "publicado_ts": 1796382406,
- "publicado": "2026-12-04 08:06 -03",
- "motivo": "sem mudança, mas publicação com 13 h (renova o carimbo)"
+ "mercado_capturado": "2026-12-04 18:00",
+ "publicado_ts": 1796418016,
+ "publicado": "2026-12-04 18:00 -03",
+ "motivo": "rodada nova de scouts (37 -> 38)"
 }
